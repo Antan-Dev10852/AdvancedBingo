@@ -1,0 +1,119 @@
+{
+ "dimension": "nether",
+ "goals": [
+  {
+   "type": "obtain",
+   "target": "minecraft:netherrack",
+   "count": 32,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:quartz",
+   "count": 8,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:glowstone_dust",
+   "count": 8,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:soul_sand",
+   "count": 8,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:magma_cream",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:crimson_stem",
+   "count": 8,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:warped_stem",
+   "count": 8,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:blaze_rod",
+   "count": 2,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:ghast_tear",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:wither_skeleton_skull",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:ancient_debris",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:zombified_piglin",
+   "count": 2,
+   "difficulty": "medium"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:magma_cube",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:blaze",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:ghast",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:hoglin",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:story/enter_the_nether",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:nether/find_fortress",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:nether/find_bastion",
+   "count": 1,
+   "difficulty": "hard"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "dimension": "end",
+ "goals": [
+  {
+   "type": "obtain",
+   "target": "minecraft:end_stone",
+   "count": 16,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:chorus_fruit",
+   "count": 4,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:shulker_shell",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:elytra",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:dragon_breath",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:shulker",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:ender_dragon",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:story/enter_the_end",
+   "count": 1,
+   "difficulty": "hard"
+  }
+ ]
+}

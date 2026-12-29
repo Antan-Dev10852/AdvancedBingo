@@ -1,0 +1,10 @@
+{
+  "square_complete": {
+    "subtitle": "subtitles.advancedbingo.square_complete",
+    "sounds": [{ "name": "minecraft:entity.player.levelup", "type": "event" }]
+  },
+  "match_win": {
+    "subtitle": "subtitles.advancedbingo.match_win",
+    "sounds": [{ "name": "minecraft:ui.toast.challenge_complete", "type": "event" }]
+  }
+}

@@ -1,0 +1,875 @@
+{
+ "dimension": "overworld",
+ "goals": [
+  {
+   "type": "obtain",
+   "target": "minecraft:oak_log",
+   "count": 16,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:cobblestone",
+   "count": 32,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:dirt",
+   "count": 32,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:sand",
+   "count": 16,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:gravel",
+   "count": 8,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:coal",
+   "count": 8,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:apple",
+   "count": 2,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:wheat_seeds",
+   "count": 8,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:stick",
+   "count": 16,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:flint",
+   "count": 3,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:feather",
+   "count": 4,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:egg",
+   "count": 4,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:string",
+   "count": 4,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:bone",
+   "count": 4,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:rotten_flesh",
+   "count": 8,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:leather",
+   "count": 3,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:white_wool",
+   "count": 3,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:sugar_cane",
+   "count": 6,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:kelp",
+   "count": 8,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:clay_ball",
+   "count": 8,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:dandelion",
+   "count": 4,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:poppy",
+   "count": 4,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:cactus",
+   "count": 3,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:pumpkin",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:iron_ingot",
+   "count": 8,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:copper_ingot",
+   "count": 8,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:gold_ingot",
+   "count": 4,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:redstone",
+   "count": 8,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:lapis_lazuli",
+   "count": 8,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:obsidian",
+   "count": 2,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:gunpowder",
+   "count": 4,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:ender_pearl",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:spider_eye",
+   "count": 3,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:slime_ball",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:melon_slice",
+   "count": 8,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:ink_sac",
+   "count": 3,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:glow_ink_sac",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:honeycomb",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:amethyst_shard",
+   "count": 4,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:moss_block",
+   "count": 4,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:pointed_dripstone",
+   "count": 4,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:salmon",
+   "count": 3,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:cod",
+   "count": 3,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:diamond",
+   "count": 3,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:emerald",
+   "count": 4,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:cake",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:enchanted_book",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:name_tag",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:saddle",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:music_disc_13",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:nautilus_shell",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:sea_lantern",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "minecraft:golden_apple",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:crafting_table",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:furnace",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:chest",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:wooden_pickaxe",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:stone_sword",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:stone_axe",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:torch",
+   "count": 16,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:ladder",
+   "count": 6,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:oak_boat",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:oak_door",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:bowl",
+   "count": 4,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:bread",
+   "count": 3,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:paper",
+   "count": 6,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:glass_pane",
+   "count": 8,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:white_bed",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:shield",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:bucket",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:iron_pickaxe",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:iron_chestplate",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:bow",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:arrow",
+   "count": 16,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:fishing_rod",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:shears",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:compass",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:clock",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:hopper",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:piston",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:rail",
+   "count": 16,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:minecart",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:book",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:bookshelf",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:cauldron",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:anvil",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:lantern",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:campfire",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:smoker",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:blast_furnace",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:barrel",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:composter",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:lectern",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:diamond_sword",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:diamond_pickaxe",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:enchanting_table",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:jukebox",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:tnt",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:observer",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:dispenser",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:golden_carrot",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:spyglass",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "craft",
+   "target": "minecraft:lightning_rod",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:zombie",
+   "count": 3,
+   "difficulty": "easy"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:skeleton",
+   "count": 2,
+   "difficulty": "easy"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:spider",
+   "count": 2,
+   "difficulty": "easy"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:cow",
+   "count": 3,
+   "difficulty": "easy"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:pig",
+   "count": 3,
+   "difficulty": "easy"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:sheep",
+   "count": 3,
+   "difficulty": "easy"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:chicken",
+   "count": 3,
+   "difficulty": "easy"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:creeper",
+   "count": 2,
+   "difficulty": "medium"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:drowned",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:enderman",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:squid",
+   "count": 2,
+   "difficulty": "medium"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:slime",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:witch",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:pillager",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "kill",
+   "target": "minecraft:phantom",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:plains",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:forest",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:river",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:beach",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:desert",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:taiga",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:swamp",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:savanna",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:jungle",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:snowy_plains",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:badlands",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:mushroom_fields",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:cherry_grove",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:deep_dark",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "biome",
+   "target": "minecraft:lush_caves",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:story/mine_stone",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:story/upgrade_tools",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:story/smelt_iron",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:adventure/sleep_in_bed",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:husbandry/plant_seed",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:story/iron_tools",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:story/lava_bucket",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:adventure/trade",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:adventure/shoot_arrow",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:husbandry/breed_an_animal",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:husbandry/tame_an_animal",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "advancement",
+   "target": "minecraft:husbandry/fishy_business",
+   "count": 1,
+   "difficulty": "medium"
+  }
+ ]
+}

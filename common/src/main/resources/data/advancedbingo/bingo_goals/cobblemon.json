@@ -1,0 +1,245 @@
+{
+ "dimension": "overworld",
+ "goals": [
+  {
+   "type": "obtain",
+   "target": "cobblemon:red_apricorn",
+   "count": 4,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "cobblemon:blue_apricorn",
+   "count": 2,
+   "difficulty": "easy"
+  },
+  {
+   "type": "obtain",
+   "target": "cobblemon:oran_berry",
+   "count": 3,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "cobblemon:poke_ball",
+   "count": 4,
+   "difficulty": "easy"
+  },
+  {
+   "type": "craft",
+   "target": "cobblemon:great_ball",
+   "count": 2,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "cobblemon:ultra_ball",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "craft",
+   "target": "cobblemon:potion",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "craft",
+   "target": "cobblemon:pc",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "craft",
+   "target": "cobblemon:healing_machine",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "obtain",
+   "target": "cobblemon:fire_stone",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "cobblemon:water_stone",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "cobblemon:leaf_stone",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "obtain",
+   "target": "cobblemon:thunder_stone",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "catch",
+   "target": "cobblemon:any",
+   "count": 3,
+   "difficulty": "easy"
+  },
+  {
+   "type": "catch",
+   "target": "cobblemon:pidgey",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "catch",
+   "target": "cobblemon:rattata",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "catch",
+   "target": "cobblemon:caterpie",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "catch",
+   "target": "cobblemon:magikarp",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "catch",
+   "target": "cobblemon:zubat",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "catch",
+   "target": "cobblemon:geodude",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "catch",
+   "target": "cobblemon:pikachu",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "catch",
+   "target": "cobblemon:eevee",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "catch",
+   "target": "cobblemon:gastly",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "evolve",
+   "target": "cobblemon:any",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "battle",
+   "target": "cobblemon:wild",
+   "count": 3,
+   "difficulty": "easy"
+  },
+  {
+   "type": "apricorn",
+   "target": "cobblemon:any",
+   "count": 8,
+   "difficulty": "easy"
+  },
+  {
+   "type": "catch_type",
+   "target": "cobblemon:normal",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "catch_type",
+   "target": "cobblemon:water",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "catch_type",
+   "target": "cobblemon:bug",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "catch_type",
+   "target": "cobblemon:flying",
+   "count": 1,
+   "difficulty": "easy"
+  },
+  {
+   "type": "catch_type",
+   "target": "cobblemon:grass",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "catch_type",
+   "target": "cobblemon:fire",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "catch_type",
+   "target": "cobblemon:electric",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "catch_type",
+   "target": "cobblemon:rock",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "catch_type",
+   "target": "cobblemon:poison",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "catch_type",
+   "target": "cobblemon:ground",
+   "count": 1,
+   "difficulty": "medium"
+  },
+  {
+   "type": "catch_type",
+   "target": "cobblemon:psychic",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "catch_type",
+   "target": "cobblemon:ghost",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "catch_type",
+   "target": "cobblemon:dragon",
+   "count": 1,
+   "difficulty": "hard"
+  },
+  {
+   "type": "catch_type",
+   "target": "cobblemon:ice",
+   "count": 1,
+   "difficulty": "hard"
+  }
+ ]
+}

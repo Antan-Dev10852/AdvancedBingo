@@ -1,0 +1,41 @@
+modLoader = "javafml"
+loaderVersion = "[4,)"
+license = "All Rights Reserved"
+
+[[mixins]]
+config = "advancedbingo.mixins.json"
+
+[[mods]]
+modId = "advancedbingo"
+version = "${version}"
+displayName = "Advanced Bingo"
+authors = "antan"
+description = "Configurable team and solo bingo for multiplayer servers."
+
+[[dependencies.advancedbingo]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.advancedbingo]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1]"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.advancedbingo]]
+modId = "architectury"
+type = "required"
+versionRange = "[13.0.8,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.advancedbingo]]
+modId = "cobblemon"
+type = "optional"
+versionRange = "[1.8,)"
+ordering = "AFTER"
+side = "BOTH"

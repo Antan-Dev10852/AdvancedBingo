@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "advancedbingo",
+  "version": "${version}",
+  "name": "Advanced Bingo",
+  "description": "Configurable team and solo bingo for multiplayer servers.",
+  "authors": ["antan"],
+  "license": "All Rights Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["antan.advancedbingo.fabric.AdvancedBingoFabric"],
+    "client": ["antan.advancedbingo.fabric.client.AdvancedBingoFabricClient"]
+  },
+  "mixins": ["advancedbingo.mixins.json"],
+  "suggests": {
+    "cobblemon": "*"
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "architectury": ">=13.0.8",
+    "fabric-api": "*"
+  }
+}

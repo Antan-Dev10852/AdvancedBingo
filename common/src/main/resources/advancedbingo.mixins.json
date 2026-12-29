@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "package": "antan.advancedbingo.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "BaseFireBlockMixin",
+    "EndPortalBlockMixin",
+    "MinecraftServerAccessor",
+    "NetherPortalBlockMixin",
+    "ServerLevelMixin",
+    "ServerLevelTimeMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
